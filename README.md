@@ -122,7 +122,7 @@ The `sentinel` element is by default detached from the list when the current
 size reaches the available length, unless you're using `awaitMore`. In case your
 list is in memory and you rely on the list for incremental rendering only, the
 default detaching behavior suffices. If you're loading more items in an
-asynchoronous way, make sure you switch `awaitMore` once you reach the total
+asynchronous way, make sure you switch `awaitMore` once you reach the total
 length (bottom of the list).
 
 The prop `itemCount` must be used if the prop `items` is not provided, and
