@@ -8,6 +8,6 @@ import Axis from './components/Axis';
 import './components/style.css';
 
 storiesOf('Examples', module)
-    .add('Synchoronous', InfiniteList)
-    .add('Asynchoronous', () => <AsyncList />)
+    .add('Synchronous', InfiniteList)
+    .add('Asynchronous', () => <AsyncList />)
     .add('X-Axis', Axis);
